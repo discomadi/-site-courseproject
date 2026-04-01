@@ -1,0 +1,499 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Madi Security</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar (sit on top) -->
+    <div class="w3-top">
+      <div class="w3-bar w3-white w3-wide w3-padding w3-card">
+        <a href="#home" class="w3-bar-item w3-button"><b>Madi</b> Security</a>
+        <!-- Float links to the right. Hide them on small screens -->
+        <nav class="w3-right w3-hide-small">
+          <a href="#projects" class="w3-bar-item w3-button">Services</a>
+          <a href="#about" class="w3-bar-item w3-button">About us</a>
+          <a href="#why" class="w3-bar-item w3-button">Why us?</a>
+          <a href="#quiz" class="w3-bar-item w3-button">Quiz</a>
+          <a href="#calculator" class="w3-bar-item w3-button">Calculator</a>
+          <a href="#contact" class="w3-bar-item w3-button">Contact</a>
+          <button
+            id="themeBtn"
+            class="w3-bar-item w3-button"
+            onclick="toggleTheme()"
+          >
+            Dark Theme
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header
+      class="w3-display-container w3-content w3-wide"
+      style="max-width: 1500px"
+      id="home"
+    >
+      <img
+        class="w3-image"
+        src="content/img/security-commitment-displayed-on-laptop-1920x960.jpg"
+        alt="Architecture"
+      />
+      <div class="w3-display-middle w3-margin-top w3-center">
+        <h1 class="w3-xxlarge w3-text-white">
+          <span class="w3-padding w3-black w3-opacity-min"
+            ><b>Madi</b> Security</span
+          >
+        </h1>
+      </div>
+    </header>
+    <hr />
+    <!-- Page content -->
+    <main class="w3-content w3-padding page-content" style="max-width: 1564px">
+      <!-- Project Section -->
+      <div class="w3-container w3-padding-32" id="projects">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          Services
+        </h3>
+      </div>
+
+      <div class="w3-row-padding">
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <div class="w3-display-container">
+            <div class="w3-display-topleft w3-black w3-padding">
+              Basic security
+            </div>
+            <img
+              class="service"
+              src="content/img/the-skills-and-responsibilities-of-a-security-guard-image-1024x683.webp"
+              alt="House"
+            />
+          </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <div class="w3-display-container">
+            <div class="w3-display-topleft w3-black w3-padding">
+              Armed security
+            </div>
+            <img
+              class="service"
+              src="content/img/Armed-security-course-1.webp"
+              alt="House"
+            />
+          </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <div class="w3-display-container">
+            <div class="w3-display-topleft w3-black w3-padding">
+              Security escort
+            </div>
+            <img
+              class="service"
+              src="content/img/maxresdefault.jpg"
+              alt="House"
+            />
+          </div>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <div class="w3-display-container">
+            <div class="w3-display-topleft w3-black w3-padding">
+              Cybersecurity
+            </div>
+            <img
+              class="service"
+              src="content/img/Cybersecurity-Man-at-Desk.jpg"
+              alt="House"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="w3-container w3-padding-32" id="packages">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          Service Packages
+        </h3>
+
+        <table class="w3-table-all w3-hoverable">
+          <caption>
+            Security service packages (monthly)
+          </caption>
+          <thead>
+            <tr>
+              <th>Package</th>
+              <th>Best for</th>
+              <th>Includes</th>
+              <th>Response time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Starter</td>
+              <td>Small office</td>
+              <td>1 guard, daily reporting</td>
+              <td>30–60 min</td>
+            </tr>
+            <tr>
+              <td>Business</td>
+              <td>Shop / warehouse</td>
+              <td>2 guards, patrol + CCTV monitoring</td>
+              <td>15–30 min</td>
+            </tr>
+            <tr>
+              <td>Enterprise</td>
+              <td>Large facility</td>
+              <td>24/7 shift team, patrol, incident protocols</td>
+              <td>5–15 min</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <hr />
+
+      <!-- About Section -->
+      <div class="w3-container w3-padding-32" id="about">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          About us
+        </h3>
+        <p>
+          Madi Security delivers full-cycle security services backed by strong
+          operational leadership and structured training. We deploy teams for
+          basic and armed security assignments, coordinate escort operations,
+          and support clients with prevention-focused planning. Every engagement
+          is guided by clear rules of conduct, communication standards, and
+          supervision to ensure consistency and safety. Our mission is to
+          provide dependable protection through professional personnel, rapid
+          coordination, and continuous improvement in skills and procedures.
+        </p>
+      </div>
+
+      <div class="w3-row-padding w3-grayscale">
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <img
+            src="content/img/arnold-schwarzenegger-headshot-654x500-1.jpg"
+            alt="John"
+            style="width: 100%"
+          />
+          <h3>Madi Temirkhan</h3>
+          <p class="w3-opacity">CEO & Founder</p>
+          <p>
+            An experienced security leader known for building disciplined teams
+            and delivering reliable protection planning, risk assessment, and
+            rapid-response operations for corporate and private clients.
+          </p>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <img
+            src="content/img/Bruce_Willis_by_Gage_Skidmore_3.jpg"
+            alt="Jane"
+            style="width: 100%"
+          />
+          <h3>Khaknazar Amanghali</h3>
+          <p class="w3-opacity">Basic & Armed Security Department Chair</p>
+          <p>
+            An experienced operations leader trusted to set standards, oversee
+            training and compliance, and coordinate personnel to deliver safe,
+            disciplined, and effective security coverage.
+          </p>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <img
+            src="content/img/-2023-09-24-101733359-19-1695543455.png"
+            alt="Mike"
+            style="width: 100%"
+          />
+          <h3>Ualikhan Bolatbek</h3>
+          <p class="w3-opacity">Security Escort Master</p>
+          <p>
+            A skilled security specialist trusted to plan and lead escort
+            operations, ensuring safe, discreet movement of clients through
+            dynamic environments with strong situational awareness and
+            coordination.
+          </p>
+        </div>
+        <div class="w3-col l3 m6 w3-margin-bottom">
+          <img
+            src="content/img/Jason_Statham_-.webp"
+            alt="Dan"
+            style="width: 100%"
+          />
+          <h3>Dias Rakhmanov</h3>
+          <p class="w3-opacity">Cybersecurity Master</p>
+          <p>
+            An experienced cybersecurity professional recognized for proactive
+            defense, rapid incident handling, and reliable protection of
+            critical information.
+          </p>
+        </div>
+      </div>
+
+      <div class="w3-container w3-padding-32" id="why">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          Why us?
+        </h3>
+        <p>Security services are usable in many directions:</p>
+        <div class="frame">
+          <div class="videoframe">
+            <iframe
+              width="560"
+              height="315"
+              src="https://www.youtube.com/embed/BOtnYGxmwhs?si=vAI67J_UWydXP5Wq"
+              title="YouTube video player"
+              frameborder="0"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+            <video
+              width="560"
+              height="315"
+              src="content/video/videoplayback.mp4"
+              title="Vid"
+              controls="on"
+            ></video>
+          </div>
+          <iframe
+            class="pdf"
+            src="content/pdf/528337535-Top-7-Reasons-Why-Should-You-Hire-a-Security-Service-1.pdf"
+            frameborder="0"
+            >Security pdf</iframe
+          >
+        </div>
+        <div class="listwhy">
+          <ol>
+            <li>
+              <strong>Prevention-first protection:</strong>
+              <q>Most incidents are avoidable when risks are spotted early.</q>
+              <em>Visible presence + smart planning</em> reduces theft,
+              conflict, and disruption.
+            </li>
+
+            <li>
+              <strong>Faster, calmer response in emergencies:</strong>
+              <q>Seconds matter in a crisis.</q>
+              Trained security can manage crowds, coordinate evacuation, and
+              contact emergency services quickly and correctly.
+            </li>
+
+            <li>
+              <strong>Professional access control:</strong>
+              <q>Control entry, control risk.</q>
+              Security verifies identities, checks permissions, and protects
+              restricted areas—especially at events and facilities.
+            </li>
+
+            <li>
+              <strong>Protect people, property, and reputation:</strong>
+              <q>Your safety standards are part of your brand.</q>
+              A competent team helps clients, staff, and visitors feel safe
+              while keeping operations smooth.
+            </li>
+
+            <li>
+              <strong>Clear procedures and documentation:</strong>
+              <q>What gets recorded gets improved.</q>
+              <pre>
+              - Patrol logs / incident reports
+              - Shift handover notes
+              - Evidence preservation basics
+    </pre
+              >
+              These records support accountability and better decision-making.
+            </li>
+          </ol>
+        </div>
+      </div>
+      <hr />
+      <div class="w3-container w3-padding-32" id="quiz">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          JavaScript Quiz
+        </h3>
+        <p>Answer the questions and get a discount for the calculator.</p>
+
+        <form id="quizForm" class="w3-container form-box">
+          <div class="question w3-padding-16">
+            <p><b>1. Which method finds an HTML element by id?</b></p>
+            <p><input type="radio" name="q1" value="a" /> getElementById()</p>
+            <p>
+              <input type="radio" name="q1" value="b" />
+              getElementsByClassName()
+            </p>
+            <p><input type="radio" name="q1" value="c" /> queryTag()</p>
+          </div>
+
+          <div class="question w3-padding-16">
+            <p>
+              <b
+                >2. Which loop is better when number of repetitions is known?</b
+              >
+            </p>
+            <p><input type="radio" name="q2" value="a" /> while</p>
+            <p><input type="radio" name="q2" value="b" /> for</p>
+            <p><input type="radio" name="q2" value="c" /> switch</p>
+          </div>
+
+          <div class="question w3-padding-16">
+            <p><b>3. Which property changes text inside an element?</b></p>
+            <p><input type="radio" name="q3" value="a" /> innerText</p>
+            <p><input type="radio" name="q3" value="b" /> src</p>
+            <p><input type="radio" name="q3" value="c" /> href</p>
+          </div>
+
+          <div class="question w3-padding-16">
+            <p><b>4. Which option cannot be used as a variable name?</b></p>
+            <p><input type="radio" name="q4" value="a" /> return</p>
+            <p><input type="radio" name="q4" value="b" /> $dollar</p>
+            <p><input type="radio" name="q4" value="c" /> createElement</p>
+          </div>
+
+          <p>
+            <button type="submit" class="w3-button w3-black w3-margin-right">
+              Check Quiz
+            </button>
+            <button
+              type="button"
+              class="w3-button w3-light-grey"
+              onclick="resetQuiz()"
+            >
+              Reset Quiz
+            </button>
+          </p>
+        </form>
+
+        <h4 id="quizResult" class="w3-panel w3-pale-yellow result-box">
+          Quiz result will appear here.
+        </h4>
+        <div id="createdMessageBox"></div>
+      </div>
+      <hr />
+      <div class="w3-container w3-padding-32" id="calculator">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          Discount Calculator
+        </h3>
+        <p>Choose package details and calculate the final price.</p>
+
+        <form id="calcForm" class="w3-container form-box">
+          <p>
+            <label>Package</label>
+            <select id="package" class="w3-input w3-border">
+              <option value="starter">Starter</option>
+              <option value="business">Business</option>
+              <option value="enterprise">Enterprise</option>
+            </select>
+          </p>
+
+          <p>
+            <label>Months</label>
+            <input
+              class="w3-input w3-border"
+              type="number"
+              id="months"
+              min="1"
+              max="24"
+              value="1"
+            />
+          </p>
+
+          <p>
+            <label>Extra guards</label>
+            <input
+              class="w3-input w3-border"
+              type="number"
+              id="guards"
+              min="0"
+              max="10"
+              value="0"
+            />
+          </p>
+
+          <p>
+            <button type="submit" class="w3-button w3-black w3-margin-right">
+              Calculate
+            </button>
+            <button
+              type="button"
+              class="w3-button w3-light-grey"
+              onclick="clearCalculator()"
+            >
+              Clear
+            </button>
+          </p>
+        </form>
+
+        <h4 id="calcResult" class="w3-panel w3-pale-blue result-box">
+          Calculator result will appear here.
+        </h4>
+      </div>
+      <hr />
+      <!-- Contact Section -->
+      <div class="w3-container w3-padding-32" id="contact">
+        <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+          Contact
+        </h3>
+        <p>Lets get in touch!</p>
+        <form action="/action_page.php" target="_blank">
+          <input
+            class="w3-input w3-border"
+            type="text"
+            placeholder="Name"
+            required
+            name="Name"
+          />
+          <input
+            class="w3-input w3-section w3-border"
+            type="email"
+            placeholder="Email"
+            required
+            name="Email"
+          />
+          <input
+            class="w3-input w3-section w3-border"
+            type="text"
+            placeholder="Subject"
+            required
+            name="Subject"
+          />
+          <input
+            class="w3-input w3-section w3-border"
+            type="text"
+            placeholder="Comment"
+            required
+            name="Comment"
+          />
+          <button class="w3-button w3-black w3-section" type="submit">
+            <i class="fa fa-paper-plane"></i> SEND MESSAGE
+          </button>
+        </form>
+        <div class="address">
+          <h3 class="w3-border-bottom w3-border-light-grey w3-padding-16">
+            Address
+          </h3>
+          <div class="addressbox">
+            <iframe
+              src="https://yandex.ru/map-widget/v1/?um=constructor%3A3aac82916f04025c5372ac9bd408c4f8d5af529de6112751120767cce870a1af&amp;source=constructor"
+              width="808"
+              height="591"
+              frameborder="0"
+            ></iframe>
+          </div>
+        </div>
+      </div>
+
+      <!-- End page content -->
+    </main>
+
+    <!-- Footer -->
+    <footer class="w3-center w3-black w3-padding-16">
+      <p>By Madi Temirkhan 2026</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
